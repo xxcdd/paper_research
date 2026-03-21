@@ -150,10 +150,12 @@ docs/research-sessions/YYYYMMDD_HHMMSS_topic/
 └── synthesis_<topic>.md         # 最终综合报告
 ```
 
-### 步骤 2.2: 启动并行研究者
+### 步骤 2.2: 启动并行研究者子Agent
 
 为每个子主题生成一个研究者。所有研究者同时运行。
-
+并行研究者子Agent
+并行研究者子Agent
+并行研究者子Agent
 **研究者提示词模板:**
 ```
 研究以下子主题，并将发现保存到 {research_path}/{subtopic_name}.md。
