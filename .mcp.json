@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "WebSearch": {
+      "args": [
+        "open-websearch@latest"
+      ],
+      "command": "npx",
+      "env": {
+        "MODE": "stdio"
+      }
+    }
+  }
+}
